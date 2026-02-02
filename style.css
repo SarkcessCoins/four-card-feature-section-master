@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ 
+}
+footer{
+    margin-top: 4em;
+}
+ .attribution { font-size: 11px; }
+.attribution a { color: hsl(228, 45%, 44%); }
+body{
+    display: flex;
+    height: 100svh;
+    font-family: "poppins", sans-serif;
+    max-height: 100vh;
+    flex-direction: column;
+    margin-top: 2em;
+    align-items: center;
+    background-color:  hsl(0, 0%, 100%); 
+}
+
+main{
+   width: 80%;
+   display: flex;
+   justify-content: center;
+}
+header{
+    text-align: center;
+}
+.head-p{
+    color:  hsl(212, 6%, 44%);
+    font-size: 1.8rem;
+    font-weight: 200;
+   
+}
+.card-container h2{
+    font-family: "poppins", sans-serif;
+    font-weight: 600;
+}
+.sub-heading{
+    font-weight: bold;
+    color:  hsl(212, 6%, 44%);
+   line-height: 1.5;
+   padding-top: 1em;
+}
+article{
+    width: 18em;
+    padding: 1em;
+    border: 2px solid whitesmoke;
+    box-shadow: 14px 14px whitesmoke; 
+}
+article img{
+    display: block;
+    width: 20%;
+    padding-top: 1em;
+    margin-left: 12em;
+}
+.card-1, .card-2, .card-3, .card-4{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 0.5em;
+    margin-top: 1.7em;
+}
+.card-1{
+    border-top: 3px solid hsl(180, 62%, 55%);
+}
+.card-2{
+  border-top: 3px solid hsl(0, 78%, 62%);
+}
+.card-3{
+  border-top: 3px solid hsl(34, 97%, 64%);
+}
+
+.card-4{
+  border-top: 3px solid hsl(212, 86%, 64%);
+}
+
+@media (min-width :1000px) {
+    .card-container{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr ;
+        grid-template-rows: 1fr 1fr;
+        gap: 2em;
+    }
+    .card-1{
+        grid-row: 1 /span 2;
+        align-self: center;
+        
+    }
+    .card-2{
+     align-self: end;
+
+    }
+    .card-3{
+        grid-column-start: 2;
+        grid-row: 2;
+        align-self: start;   
+    }
+    .card-4{
+        
+        grid-column-start: 3;
+        grid-row: 1 / span 2;
+      
+        align-self: center; 
+    } 
+ 
+
+}
